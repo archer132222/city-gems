@@ -1,6 +1,6 @@
 # City Gems
+## website link: https://city-gems.netlify.app/
 
-**Live Demo:** [https://hossam-alzahrani.github.io/city-gems/](https://hossam-alzahrani.github.io/city-gems/)
 
 A web application for discovering cultural landmarks, historical sites, beaches, museums, and local restaurants around the world, complete with rich descriptions, Wikimedia photography, and user-specific saved lists.
 
